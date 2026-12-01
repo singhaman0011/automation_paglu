@@ -1,0 +1,18 @@
+# Workflow [No indentation required for naming the workflowl
+name: Hello
+
+# On tells when the workflow should run (Give indentation by tab)
+on :
+  workflow_dispatch:
+  
+# Job tells what the workflow should do, there can be one or more than one jobs, hence we write Jobs
+#job is an object so needs indentation
+jobs: 
+#1st job(give indentation)
+  say-hello: 
+    # Creates an Ephermal Container with Ubantu latest or we acn create our own while selecting it from the dropdown
+    runs-on: ubuntu-latest
+    # The above Ephermal Container will have stpes to execute, hence we need to name those steps, and use 'run' . The 'run' has the cmmd to execute
+    steps:
+      - name: Learning CI/CD
+      run: echo "Learning"
