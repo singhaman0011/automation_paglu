@@ -4,10 +4,10 @@
 Should Have Name
 
 ## Jobs
-# Should be inside the workflow
+Should be inside the workflow
 
 ## Steps
-# Should be insite the job I
+Should be insite the job I
 
 ## Actions
-# Should be inside the Steps
+Should be inside the Steps
