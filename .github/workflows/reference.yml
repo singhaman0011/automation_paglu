@@ -1,0 +1,17 @@
+# Just to take reference to make the Frontend CI Pipeline ...
+name : CI
+
+  on:
+    push:
+      branches: [main]
+
+  jobs:
+    build-and-push:
+      runs-on : ubantu-latest
+      steps:
+      -name: Checkout code(bring the code)
+      uses: actions/checkout@v7
+
+      -name: Docker Setup[login]
+      uses: docker/login-action@v4
+      
