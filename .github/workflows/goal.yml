@@ -1,2 +1,21 @@
 # Goal - I have to Lint, Build, Test the code for Frontend & Backend
 # then Push the images to DockerHub
+
+name:CI
+
+on :
+push:
+branches: [advanced]
+
+jobs:
+  frontend: 
+  steps:
+    -Lint
+    - Build
+    -Push to Docker Hub
+    
+  backend:
+    steps:
+      -Lint
+      -Build
+      -Push to Docker hub
