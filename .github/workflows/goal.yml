@@ -1,5 +1,6 @@
 # Goal - I have to Lint, Build, Test the code for Frontend & Backend
 # then Push the images to DockerHub
+#(this is what you to have to do for the CI/Cd pipeline)
 
 name:CI
 
@@ -12,10 +13,12 @@ jobs:
   steps:
     -Lint
     - Build
+    -Test
     -Push to Docker Hub
     
   backend:
     steps:
       -Lint
       -Build
+      -Test
       -Push to Docker hub
